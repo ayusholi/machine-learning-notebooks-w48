@@ -2,5 +2,5 @@
 
 ## [Unreleased]
 
-- add environment variable support
-- Updated: 2026-11-29T14:00:00.838Z
+- add integration tests for API endpoints
+- Updated: 2026-12-01T14:00:01.127Z
