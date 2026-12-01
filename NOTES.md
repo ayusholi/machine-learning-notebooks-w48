@@ -1,7 +1,7 @@
 # Notes
 
-Last updated: 2026-11-29T14:00:00.838Z
+Last updated: 2026-12-01T14:00:01.127Z
 
 ## Progress
 
-- optimize database query performance
+- add health check endpoint
