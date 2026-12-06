@@ -1,7 +1,7 @@
 # Notes
 
-Last updated: 2026-12-05T14:00:01.162Z
+Last updated: 2026-12-06T14:00:00.955Z
 
 ## Progress
 
-- add integration tests for API endpoints
+- add setup and installation guide
